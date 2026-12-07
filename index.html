@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLDCOMP Midterm Cloud Deployment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <span class="badge">CLDCOMP • MIDTERM PRACTICAL EXAM</span>
+    <h1>Azure Cloud Web Server</h1>
+    <p class="subtitle">Deployed on Ubuntu Linux + Nginx via Microsoft Azure</p>
+
+    <section class="info-grid">
+      <div class="info-box">
+        <span class="label">STUDENT FULL NAME</span>
+        <!-- EDIT HERE: Replace with your Full Name -->
+        <p class="value">Stephaniejen Mondragon Topinio</p>
+      </div>
+
+      <div class="info-box">
+        <span class="label">SECTION</span>
+        <!-- EDIT HERE: Replace with your Section -->
+        <p class="value">IT-252</p>
+      </div>
+
+      <div class="info-box">
+        <span class="label">VIRTUAL MACHINE NAME</span>
+        <!-- EDIT HERE: Replace with your Azure VM Name -->
+        <p class="value">Topinio-WebVM</p>
+      </div>
+
+      <div class="info-box">
+        <span class="label">AZURE REGION</span>
+        <!-- EDIT HERE: Replace with the Region where your VM is deployed -->
+        <p class="value">East Asia</p>
+      </div>
+    </section>
+
+    <section class="security-box">
+      <h2>Cloud Security Check</h2>
+      <p class="prompt">Why must Port 22 (SSH) be restricted to your own IP instead of left open to "Any"?</p>
+      <!-- EDIT HERE: Replace the sentence below with your own 1-sentence answer -->
+      <p class="answer">
+        Port 22 (SSH) must be restricted to your own IP address to prevent unauthorized access to your virtual machine. If it is open to "Any," anyone on the internet can attempt to connect to your server, increasing the risk of hacking, password attacks, and unauthorized access.
+        <br>Restricting it to your own IP allows only your trusted device or network to access the server, making it more secure.
+      </p>
+    </section>
+
+    <footer>
+      <p>Status: <strong class="live">● LIVE ON PORT 80 (HTTP)</strong> • Hosted on Azure IaaS</p>
+    </footer>
+  </main>
+</body>
+</html>
