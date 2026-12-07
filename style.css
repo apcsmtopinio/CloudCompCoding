@@ -14,6 +14,7 @@
     align-items: center;
     justify-content: center;
     padding: 24px;
+    transition: background 0.4s ease;
   }
   
   .card {
@@ -24,6 +25,7 @@
     width: 100%;
     padding: 36px;
     box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    transition: background 0.4s ease, border 0.4s ease;
   }
   
   .badge {
@@ -62,6 +64,7 @@
     border: 1px solid #594080;
     border-radius: 10px;
     padding: 16px;
+    transition: background 0.4s ease, border 0.4s ease;
   }
   
   .label {
@@ -85,6 +88,7 @@
     border-radius: 8px;
     padding: 18px;
     margin-bottom: 24px;
+    transition: background 0.4s ease, border 0.4s ease;
   }
   
   .security-box h2 {
@@ -118,7 +122,35 @@
     color: #4ade80;
   }
 
-/* BLUE THEME */
+
+
+#themeButton {
+    background: linear-gradient(135deg, #a78bfa, #7c3aed);
+    color: #ffffff;
+    border: 1px solid #c4b5fd;
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.35);
+    transition: all 0.3s ease;
+    margin-bottom: 16px;
+}
+
+#themeButton:hover {
+    background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(139, 92, 246, 0.5);
+}
+
+#themeButton:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(139, 92, 246, 0.3);
+}
+
+
 
 body.blue-theme {
     background: linear-gradient(135deg, #0f172a, #1e3a8a);
@@ -163,4 +195,17 @@ body.blue-theme .security-box .prompt {
 body.blue-theme footer {
     border-top-color: #334155;
     color: #94a3b8;
+}
+
+
+
+body.blue-theme #themeButton {
+    background: linear-gradient(135deg, #38bdf8, #0369a1);
+    border-color: #7dd3fc;
+    box-shadow: 0 4px 12px rgba(56, 189, 248, 0.35);
+}
+
+body.blue-theme #themeButton:hover {
+    background: linear-gradient(135deg, #0ea5e9, #075985);
+    box-shadow: 0 7px 18px rgba(56, 189, 248, 0.5);
 }
