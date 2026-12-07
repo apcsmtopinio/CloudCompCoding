@@ -25,7 +25,6 @@ body {
     width: 100%;
     padding: 36px;
     box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
-    transition: background 0.4s ease, border 0.4s ease;
 }
 
 .badge {
@@ -120,17 +119,16 @@ footer {
     color: #4ade80;
 }
 
-
+/* Theme Button */
 #themeButton {
     background: #8b5cf6;
-    color: white;
+    color: #ffffff;
     border: none;
     padding: 10px 18px;
     border-radius: 8px;
     cursor: pointer;
     font-weight: 600;
     margin-bottom: 20px;
-    transition: background 0.3s ease;
 }
 
 #themeButton:hover {
